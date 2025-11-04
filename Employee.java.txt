@@ -45,6 +45,7 @@ public class Employee {
     public void raiseSalary(double percent) {
         salary = salary + (salary * percent / 100);
         System.out.println(name + "'s new salary: " + salary);
+      System.out.println("  ");
     }
 
     // 7️⃣ main method for testing
